@@ -50,7 +50,7 @@ function Row({ report }: { report: PackageReport }) {
       {findings.length > 0 && (
         <ul className="findings">
           {findings.map((f) => (
-            <li key={f.code + (f.link?.label ?? '')}>
+            <li key={f.code + (f.link?.url ?? '')}>
               <span className={`pill sev-${f.severity}`}>{LABELS[f.severity]}</span>
               <div>
                 <strong>{f.title}</strong>

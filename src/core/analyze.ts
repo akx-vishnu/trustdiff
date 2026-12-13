@@ -17,7 +17,7 @@ export interface Context {
 export const isRegistryUrl = (url: string | undefined): boolean =>
   !url || /^https:\/\/registry\.(npmjs\.org|yarnpkg\.com)\//.test(url);
 
-const osvLink = (id: string) => ({ label: id, url: `https://osv.dev/vulnerability/${id}` });
+const osvLink = (id: string) => ({ label: 'View on OSV', url: `https://osv.dev/vulnerability/${id}` });
 const day = (iso: string) => iso.slice(0, 10);
 
 function advisoryFindings({ to, from }: { to: string[]; from: string[] }, change: Change): Finding[] {
