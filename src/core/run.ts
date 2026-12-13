@@ -3,7 +3,7 @@ import { diffLocks, parseLockfile } from './lockfile';
 import { factsFor, registryUrl, type Packument } from './registry';
 import type { Change, RegistryFacts, Report } from './types';
 
-export const MAX_REGISTRY_LOOKUPS = 150;
+export const MAX_REGISTRY_LOOKUPS = 300;
 const CONCURRENCY = 6;
 const OSV_BATCH = 500;
 

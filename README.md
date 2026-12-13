@@ -6,6 +6,8 @@
 
 **Live:** https://trustdiff.vercel.app
 
+![TrustDiff result for the example pull request](docs/result.png)
+
 
 ## What it checks
 
@@ -29,7 +31,7 @@ There is no backend. Your lockfiles are read in the browser. Only package names 
 
 - npm `package-lock.json`, lockfileVersion 2 or 3. No pnpm or Yarn lockfiles yet.
 - It reads metadata, not code. A package with nothing flagged can still be malicious.
-- The registry is queried for up to 150 changed packages per run. All changes are still checked against OSV.
+- The registry is queried for up to 300 changed packages per run. All changes are still checked against OSV.
 - When a lookup fails, the result says so and is never marked as clear.
 
 ## Architecture
