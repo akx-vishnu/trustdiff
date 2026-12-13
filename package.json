@@ -1,0 +1,47 @@
+{
+  "name": "trustdiff",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Compare two package-lock.json files and see what the change asks you to trust: known malware, new publishers, lost provenance, new install scripts and too-fresh releases.",
+  "homepage": "https://trustdiff.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akx-vishnu/trustdiff.git"
+  },
+  "keywords": [
+    "supply-chain-security",
+    "npm",
+    "lockfile",
+    "dependency-review",
+    "provenance",
+    "osv"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "oxlint src",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.3.0",
+    "oxlint": "^1.97.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
