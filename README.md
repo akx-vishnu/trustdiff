@@ -66,4 +66,6 @@ npm test
 
 ## License
 
-MIT. Built by [Akshaj V Nair](https://akshajvnair-dev.vercel.app).
+MIT. Built by [Akshaj V Nair](https://akshajvnair.vercel.app).
+
+[![GitHub: akx-vishnu](https://img.shields.io/badge/GitHub-akx--vishnu-181717?logo=github)](https://github.com/akx-vishnu)
